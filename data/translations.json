@@ -1,0 +1,51 @@
+{
+  "en": {
+    "welcome": {
+      "title": "Welcome to Fantasy Adventure",
+      "selectLanguage": "Select Language",
+      "selectTheme": "Select Theme",
+      "startGame": "Start Game",
+      "light": "Light",
+      "dark": "Dark",
+      "english": "English",
+      "polish": "Polish"
+    },
+    "game": {
+      "title": "Fantasy Adventure",
+      "paragraph1": "You stand at the entrance of an ancient dungeon. The air is thick with mystery and danger. Your torch flickers, casting shadows on the stone walls.",
+      "paragraph2": "As you venture deeper, you hear the sound of dripping water echoing through the corridors. Something moves in the darkness ahead.",
+      "paragraph3": "A goblin emerges from the shadows! Its eyes glow with malice. You grip your sword tightly, ready for battle.",
+      "paragraph4": "With a swift strike, you defeat the creature. It falls to the ground, and you notice a glimmering key in its grasp.",
+      "paragraph5": "You pick up the key and continue forward. The corridor leads to a massive door with intricate carvings. The key fits perfectly.",
+      "paragraph6": "The door creaks open, revealing a treasure chamber filled with gold and magical artifacts. You have completed your quest!",
+      "next": "Next",
+      "restart": "Restart Game",
+      "back": "Back to Welcome"
+    }
+  },
+  "pl": {
+    "welcome": {
+      "title": "Witaj w Przygodzie Fantasy",
+      "selectLanguage": "Wybierz Język",
+      "selectTheme": "Wybierz Motyw",
+      "startGame": "Rozpocznij Grę",
+      "light": "Jasny",
+      "dark": "Ciemny",
+      "english": "Angielski",
+      "polish": "Polski"
+    },
+    "game": {
+      "title": "Przygoda Fantasy",
+      "paragraph1": "Stoisz u wejścia do starożytnego lochu. Powietrze jest gęste od tajemnic i niebezpieczeństwa. Twoja pochodnia miga, rzucając cienie na kamienne ściany.",
+      "paragraph2": "Gdy zapuszczasz się głębiej, słyszysz dźwięk kapiącej wody odbijający się echem w korytarzach. Coś porusza się w ciemności przed tobą.",
+      "paragraph3": "Z cieni wyłania się goblin! Jego oczy świecą złośliwością. Ściskasz mocno miecz, gotowy do walki.",
+      "paragraph4": "Szybkim ciosem pokonujesz stworzenie. Upada na ziemię, a ty zauważasz błyszczący klucz w jego dłoni.",
+      "paragraph5": "Podnosisz klucz i idziesz dalej. Korytarz prowadzi do masywnych drzwi z misternymi rzeźbami. Klucz pasuje idealnie.",
+      "paragraph6": "Drzwi skrzypią i otwierają się, ukazując komnatę skarbów wypełnioną złotem i magicznymi artefaktami. Ukończyłeś swoją misję!",
+      "next": "Dalej",
+      "restart": "Zrestartuj Grę",
+      "back": "Powrót do Powitania"
+    }
+  }
+}
+
